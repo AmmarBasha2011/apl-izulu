@@ -1,0 +1,20 @@
+{
+  "name": "izulu",
+  "package": "izulu",
+  "version": "1.0.0",
+  "title": "مكتبة izulu — مكتبة izulu للغة APL للغة APL",
+  "description": "مكتبة izulu للغة APL. كلمات عربية للغة APL تلف حزمة izulu.",
+  "entry": "izulu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "izulu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "izulu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-izulu"
+}
